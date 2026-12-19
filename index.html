@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arief Ariadi Gunawan, learning designer</title>
+<meta name="claude:search" content="A clean personal portfolio website for a learning designer and L&D generalist, on a white background with navy type and a coral accent. Visitors read about services, work experience, key e-learning and multimedia projects, tools and contact details. Minimal one-page layout with ruled lists and a hero photo slot, like a designer's personal site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,700;0,800;1,300&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#2B2F36;--soft:#5b6270;--navy:#1B2A4A;--slate:#3E5C8A;--coral:#FF7A59;--line:#E6E9EF;--tint:#F5F7FA}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.65 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:80px;scroll-behavior:smooth}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+h1,h2,h3{line-height:1.1;margin:0;font-weight:800;letter-spacing:-.02em;color:var(--navy)}
+h2{font-size:clamp(28px,3.6vw,38px);margin-bottom:36px}
+section{padding:104px 0;border-top:1px solid var(--line)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:10px;font-weight:700;font-size:15px;text-decoration:none;border:1.5px solid var(--navy);color:var(--navy)}
+.btn.main{background:var(--navy);color:#fff}
+a:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<script>if(!matchMedia('(prefers-reduced-motion:reduce)').matches){document.documentElement.classList.add('pre');setTimeout(()=>document.documentElement.classList.remove('pre'),2500)}</script>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;gap:28px;height:68px}
+.logo{font-weight:800;font-size:18px;text-decoration:none;color:var(--navy)}
+.logo span{color:var(--coral)}
+.menu{display:flex;gap:26px;margin-left:auto;font-size:15px}
+.menu a{text-decoration:none;color:var(--soft);padding:6px 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}.menu a:hover{color:var(--navy)}
+.menu a[aria-current]{color:var(--navy);font-weight:700;border-color:var(--coral)}
+.burger{display:none;background:none;border:1.5px solid var(--line);border-radius:8px;width:44px;height:44px;font-size:20px;color:var(--navy);cursor:pointer}
+.burger:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.cta{font-weight:700;font-size:15px;text-decoration:none;color:var(--navy);border-bottom:2px solid var(--coral)}
+@media(max-width:820px){.menu{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;gap:0;background:#fff;border-bottom:1px solid var(--line);padding:8px 24px 16px}.menu.open{display:flex}.menu a{padding:12px 0}.cta{margin-left:auto}.burger{display:block}}
+</style>
+<header>
+<nav class="wrap" aria-label="Main">
+<a class="logo" href="#home">Arief<span>.</span></a>
+<div class="menu" id="menu"><a href="#services">Services</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#tools">Tools</a></div>
+<a class="cta" href="#contact">Contact</a>
+<button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Open menu">&#9776;</button>
+</nav>
+</header>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:56px;align-items:center;padding:56px 0 0}
+.hero>div:first-child{padding-bottom:64px}
+.hero h1{font-size:clamp(38px,5.4vw,60px)}
+.hero h1 em,h2 em{font-style:italic;font-weight:300;color:var(--coral)}
+.hero h1 em{text-decoration:underline 2px;text-underline-offset:10px}
+.hero p{color:var(--soft);max-width:480px;margin:24px 0 32px;font-size:17px}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.art{position:relative;aspect-ratio:4/5;max-width:380px;width:100%;justify-self:end;align-self:end}
+.pre .hero>div:first-child>*,.pre .art>*{visibility:hidden}
+.blob{position:absolute;inset:20% -6% 0 2%;background:var(--coral);border-radius:50% 50% 0 0/42% 42% 0 0}
+.photo{position:absolute;bottom:0;left:50%;transform:translateX(-50%);height:100%;width:auto;max-width:none}
+.tagr{position:absolute;padding:8px 16px;border-radius:99px;font-weight:700;font-size:14px;white-space:nowrap}
+.t1{right:-6%;top:58%;background:var(--coral);color:var(--navy);border:3px solid #fff}
+.t2{left:0;bottom:8%;background:var(--navy);color:#fff;border:3px solid #fff}
+@media(max-width:780px){.hero{grid-template-columns:1fr;padding:40px 0 0;gap:8px}.hero>div:first-child{padding-bottom:24px}.art{justify-self:start;max-width:300px;margin-left:8px}.t1{right:0}}
+</style>
+<main id="home">
+<div class="wrap hero">
+<div>
+<h1>I'm <em>Arief Ariadi,</em><br>a learning designer based in Bogor.</h1>
+<p>I design training programs, e-learning, and learning media that help people do their jobs better, from the first needs analysis to the final report.</p>
+<div class="acts">
+<a class="btn main" href="#projects">View my work</a>
+<a class="btn" href="#contact">Get in touch</a>
+</div>
+</div>
+<div class="art"><div class="blob"></div><img class="photo" src="arief.webp" width="720" height="1098" alt="Portrait of Arief Ariadi Gunawan" fetchpriority="high"><span class="tagr t1">Learning designer</span><span class="tagr t2">Instructional designer</span></div>
+</div>
+
+<style>
+.band{position:relative;margin-bottom:8px}
+.band::before{content:"";position:absolute;inset:-10px 0 auto;height:40px;background:var(--navy);transform:skewY(-1.2deg)}
+.bw{position:relative;background:var(--coral);overflow:hidden}
+.band ul{list-style:none;margin:0;padding:18px 0;color:var(--navy);display:flex;width:max-content;gap:28px;font-weight:800;font-size:clamp(16px,2vw,21px);white-space:nowrap}
+.band li::before{content:"\2733";font-weight:400;margin-right:28px}
+</style>
+<div class="band"><div class="bw"><ul id="bandList"></ul></div></div>
+
+<style>
+.svc div{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:24px;padding:22px 0;border-top:1px solid var(--line)}
+.svc h3{font-size:20px}
+.svc p{margin:0;color:var(--soft)}
+@media(max-width:700px){.svc div{grid-template-columns:1fr;gap:4px}}
+</style>
+<section id="services"><div class="wrap">
+<h2><em>What</em> I do</h2>
+<div class="svc" id="svc"></div>
+</div></section>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:64px}
+.about p{color:var(--soft);margin:0 0 16px;max-width:560px}
+.stats{display:grid;gap:28px;align-content:start}
+.stats b{display:block;font-size:clamp(40px,5vw,54px);color:var(--coral);font-weight:800;line-height:1}
+.stats span{color:var(--soft);font-size:15px}
+@media(max-width:780px){.about{grid-template-columns:1fr;gap:40px}.stats{grid-template-columns:repeat(3,minmax(0,1fr))}.stats b{font-size:34px}}
+</style>
+<section id="about"><div class="wrap about">
+<div>
+<h2>Who is <em>Arief?</em></h2>
+<p>I'm an L&amp;D generalist with a degree in Educational Technology from Universitas Negeri Jakarta and a multimedia background from vocational school. I run training end to end: Training Needs Analysis, curriculum design, building e-learning and media, running the LMS, and reporting on learning data.</p>
+<p>That mix means I can take a program from an idea on a whiteboard to finished material that people actually use.</p>
+</div>
+<div class="stats">
+<div><b>50+</b><span>learning materials built at Amerta Indah Otsuka</span></div>
+<div><b>4</b><span>organisations in L&amp;D roles</span></div>
+<div><b>1st</b><span>place, national interactive media competition</span></div>
+</div>
+</div></section>
+
+<style>
+#jobs{position:relative;padding-left:28px}
+#jobs::before,.fill{content:"";position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--line)}
+.fill{background:var(--coral);transform-origin:top;transform:scaleY(0)}
+.job{display:grid;grid-template-columns:180px minmax(0,1fr);gap:28px;padding:28px 0;border-top:1px solid var(--line)}
+.job time{color:var(--slate);font-weight:700;font-size:14px}
+.job h3{font-size:20px}
+.co{color:var(--soft);margin:4px 0 10px}
+.job ul{margin:0;padding-left:18px;color:var(--soft)}
+.job li{margin:4px 0}
+.now{display:block;margin-top:4px;color:var(--coral);font-size:13px;font-weight:700}
+@media(max-width:700px){.job{grid-template-columns:1fr;gap:6px}}
+</style>
+<section id="experience"><div class="wrap">
+<h2>Experience</h2>
+<div id="jobs"></div>
+</div></section>
+
+<style>
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px;margin-bottom:48px}
+.shot{aspect-ratio:16/10;background:var(--tint);border:1px solid var(--line);border-radius:14px;margin-bottom:18px;overflow:hidden}
+.shot img,.shot video{width:100%;height:100%;object-fit:contain;display:block}
+.shot img{object-fit:cover;object-position:left center}
+.shot img[src$="ot-flyer.webp"]{object-position:center}
+.case{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:36px;align-items:center;padding:32px;border:1px solid var(--line);border-radius:18px;margin-bottom:48px}
+.case video{width:100%;height:auto;aspect-ratio:16/9;border-radius:12px;background:var(--navy);display:block}
+.case h3{font-size:clamp(22px,2.6vw,28px);margin-bottom:10px}
+.case p{color:var(--soft);margin:0 0 14px}
+.facts{display:flex;gap:28px;margin:18px 0}
+.facts b{display:block;font-size:34px;line-height:1;color:var(--coral);font-weight:800}
+.facts span{font-size:14px;color:var(--soft)}
+.mods{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+.mods img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:8px;display:block}
+@media(max-width:820px){.case{grid-template-columns:1fr;padding:20px}.mods{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.try{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 32px;align-items:end;background:var(--navy);color:#fff;border-radius:18px;padding:32px;margin-bottom:48px}
+.try h3{color:#fff;font-size:clamp(22px,2.6vw,28px);margin:6px 0 10px}
+.try p{color:#c5cfe0;margin:0;max-width:620px}
+.try .meta{color:var(--coral)}
+.stage{grid-column:1/-1;margin-top:16px;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#0f1b33 url(img/ot-tbc.webp) center/cover;display:grid;place-items:center}
+.stage iframe{width:100%;height:100%;border:0;background:#fff}
+.stage button{font:inherit;font-weight:700;font-size:16px;min-height:52px;padding:0 26px;border-radius:10px;border:0;background:var(--coral);color:var(--navy);cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.stage button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.try a{color:#fff;font-size:15px}
+@media(max-width:820px){.try{grid-template-columns:1fr;padding:20px}}
+@media(max-width:700px){.stage{display:none}.try a{display:inline-flex;align-items:center;min-height:48px;margin-top:14px;padding:0 20px;border-radius:10px;background:var(--coral);color:var(--navy);font-weight:700;text-decoration:none}}
+.mods figure{margin:0}.mods figcaption{font-size:14px;color:var(--soft);margin-top:6px}
+.meta{font-size:14px;color:var(--slate);font-weight:700;margin-bottom:6px}
+.fc h3{font-size:22px;margin-bottom:6px}
+.fc p{margin:0;color:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:-12px 0 32px}
+.chips button{font:inherit;font-size:15px;min-height:44px;padding:0 18px;border-radius:99px;border:1.5px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;transition:border-color .2s,background .2s}
+.chips button:hover{border-color:var(--navy)}
+.chips button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.chips button:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.fc .shot{transition:transform .3s,border-color .3s}.fc:hover .shot{transform:translateY(-4px);border-color:var(--coral)}
+.svc h3{transition:color .2s}.svc div:hover h3{color:var(--coral)}
+.btn{transition:background .2s,color .2s}.btn:hover{background:var(--coral);border-color:var(--coral);color:var(--navy)}
+.tools li{transition:border-color .2s}.tools li:hover{border-color:var(--coral)}
+[hidden]{display:none!important}
+.js .rv{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}.js .rv.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}*{transition:none!important}}
+.more{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:0 48px}
+.more div{padding:18px 0;border-top:1px solid var(--line)}
+.more h3{font-size:17px;margin-bottom:2px}
+.more p{margin:0;color:var(--soft);font-size:15px}
+</style>
+<section id="projects"><div class="wrap">
+<h2>Selected <em>projects</em></h2>
+<div class="chips" id="chips" role="group" aria-label="Filter projects"></div>
+<article class="case pj" data-k="el">
+<video src="img/ot-showreel.mp4" poster="img/ot-showreel.jpg" controls playsinline preload="none" width="720" height="405" aria-label="Otsuka Academy showreel"></video>
+<div>
+<div class="meta">PT Amerta Indah Otsuka · 2025–present</div>
+<h3>Otsuka Academy: e-learning, video, and learning campaigns</h3>
+<p>As part of the L&amp;D team, I build the learning content behind Otsuka Academy and its self-learning platform, Otsuka Ilmu: interactive Storyline modules, recorded training videos, guidebooks, and the posters and articles that bring people to each program.</p>
+<div class="facts"><div><b>3</b><span>interactive modules</span></div><div><b>30+</b><span>training and event videos</span></div></div>
+</div>
+<div class="mods">
+<figure><img src="img/ot-salesmanship.webp" alt="Basic Salesmanship module, title screen" loading="lazy" width="640" height="360"><figcaption>Basic Salesmanship</figcaption></figure>
+<figure><img src="img/ot-objection.webp" alt="Objection Handling module, title screen" loading="lazy" width="640" height="480"><figcaption>Objection Handling</figcaption></figure>
+<figure><img src="img/ot-tbc.webp" alt="TBC Education module, title screen" loading="lazy" width="640" height="360"><figcaption>TBC Education</figcaption></figure>
+</div>
+</article>
+<div class="try pj" data-k="el">
+<div>
+<div class="meta">Try it yourself</div>
+<h3>TBC Education, a live e-learning module</h3>
+<p>The full Storyline module runs right here: menu, instructions, education videos, and quizzes. Built at Otsuka to help people understand and prevent tuberculosis. In Indonesian.</p>
+<a href="demo/tbc/story.html" target="_blank" rel="noopener">Open in a new tab ↗</a>
+</div>
+<div class="stage" id="stage"><button type="button" id="loadDemo">Start the module</button></div>
+</div>
+<article class="case pj" data-k="el">
+<video src="img/mpm-demo.mp4" poster="img/mpm-demo.jpg" controls muted playsinline preload="none" width="720" height="405" aria-label="Screen recording of an MPM Rent e-learning module: content slides and a quiz"></video>
+<div>
+<div class="meta">MPM Rent (PT Mitra Pinasthika Mustika Tbk) · 2025</div>
+<h3>Basic Sales and Branch Operational e-learning programs</h3>
+<p>A series of interactive Articulate Storyline 360 modules for two teams: the sales team and branch operations staff. Each module combines presenter videos, click-to-explore content, and a scored quiz at the end.</p>
+<div class="facts"><div><b>5</b><span>interactive modules</span></div><div><b>18</b><span>training videos edited</span></div></div>
+<p>My part: Storyline development and editing the training videos.</p>
+</div>
+<div class="mods" id="mods"></div>
+</article>
+<div class="feat" id="feat"></div>
+<div class="more" id="more"></div>
+</div></section>
+
+<style>
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:56px}
+.two h2{margin-bottom:8px}
+.two h3{font-size:18px;margin:22px 0 4px}
+.two p{margin:0;color:var(--soft)}
+</style>
+<section><div class="wrap two">
+<div><h2>Education</h2>
+<h3>Universitas Negeri Jakarta</h3><p>Bachelor's in Educational Technology, 2020–2024. Posters, podcasts, interactive media, motion graphics, modules, AR and VR.</p>
+<h3>SMKN 1 Cibinong</h3><p>Multimedia, 2017–2020.</p></div>
+<div><h2>Recognition</h2>
+<h3>1st place, National Interactive Instructional Media Competition</h3><p>Universitas Negeri Jakarta, 2021.</p>
+<h3>Jury, National Poster Competition</h3><p>HMP Teknologi Pendidikan UNJ, 2022–2023.</p></div>
+</div></section>
+
+<style>
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:36px}
+.tools h3{font-size:15px;color:var(--slate);margin-bottom:12px}
+.tools ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.tools li{border:1px solid var(--line);border-radius:8px;padding:6px 12px;font-size:15px}
+</style>
+<section id="tools"><div class="wrap">
+<h2>Tools I use</h2>
+<div class="tools" id="tools-list"></div>
+</div></section>
+
+<style>
+.contact{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:48px;align-items:end}
+.contact h2{font-size:clamp(32px,4.6vw,50px);margin-bottom:16px}
+.contact h2 em{font-style:italic;font-weight:300;color:var(--coral)}
+.contact p{color:var(--soft);margin:0}
+.cl{display:grid;gap:20px}
+.cl small{display:block;color:var(--soft);font-size:14px}
+.cl a{font-weight:700;font-size:18px;color:var(--navy);overflow-wrap:anywhere;text-decoration-color:var(--coral);text-underline-offset:4px}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--soft);font-size:14px}
+@media(max-width:760px){.contact{grid-template-columns:1fr;gap:32px}}
+</style>
+<section id="contact"><div class="wrap contact">
+<div><h2>Let's build learning <em>that works.</em></h2><p>Open to Learning Designer, Instructional Designer, and L&amp;D roles in Jakarta and Bogor, or remote.</p></div>
+<div class="cl">
+<div><small>Email</small><a href="mailto:garief358@gmail.com">garief358@gmail.com</a></div>
+<div><small>LinkedIn</small><a href="https://www.linkedin.com/in/arief-ariadi-631693218" target="_blank" rel="noopener">linkedin.com/in/arief-ariadi-631693218 ↗</a></div>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 Arief Ariadi Gunawan</div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+
+$('svc').innerHTML=[
+['Instructional design','Learning objectives, storyboards, and training modules built on sound learning design.'],
+['Training needs analysis','Finding the real skill gaps and turning them into a targeted curriculum, as I did for a sales team at InfinID.'],
+['E-learning development','Interactive modules in Articulate Storyline, Adobe Animate, and Captivate, ready for any LMS.'],
+['Multimedia and visual design','Training videos, motion graphics, infographics, posters, onboarding books, and catalogs.'],
+['LMS and learning data','Running Moodle and corporate LMS platforms, and turning training data into clear reports.']
+].map(([t,d])=>`<div><h3>${t}</h3><p>${d}</p></div>`).join('');
+
+$('jobs').innerHTML=[
+['Sept 2025 – present','Creative Learning and Development Intern','PT Amerta Indah Otsuka, South Jakarta',['Built 50+ learning materials: graphics, training videos, and interactive content.','Administered the LMS, supported users, and kept learning records accurate.','Prepared and analysed training data and reports to support decisions.','Supported Individual Development Plan (IDP) sessions for employees.'],1],
+['Feb – Aug 2025','Learning and Development Intern','InfinID, South Jakarta',['Ran a Training Needs Analysis and designed a curriculum for the sales team.','Led training, mentoring, and knowledge sharing to lift sales performance.','Managed the LMS and built the company intranet on SharePoint.']],
+['Sept – Dec 2024','Freelance Learning Designer','LookMedia, South Jakarta',['Built interactive e-learning modules for an LMS with Articulate Storyline and Adobe Animate.']],
+['Jul – Dec 2023','Learning and Development Intern','PT MRT Jakarta (Perseroda)',['Produced posters, infographics, modules, training catalogs, and an onboarding book.','Analysed participant data and assessment scores to evaluate programs.']]
+].map(([d,r,c,b,n])=>`<article class="job"><div><time>${d}</time>${n?'<span class="now">Current role</span>':''}</div><div><h3>${r}</h3><div class="co">${c}</div><ul>${b.map(x=>`<li>${x}</li>`).join('')}</ul></div></article>`).join('');
+
+$('mods').innerHTML=[['sales-modul-1','Sales module 1: Sales mindset B2B'],['sales-modul-5','Sales module 5: Relationship building'],['sales-modul-7','Sales module 7: Daily activities guidance'],['branch-ops-modul-8','Branch Ops module 8: Claim management'],['branch-ops-modul-10','Branch Ops module 10: Communication']].map(([f,a])=>`<img src="img/mpm-${f}.webp" alt="${a}, title screen" loading="lazy" width="560" height="315">`).join('');
+
+$('feat').innerHTML=[
+['mod','img','ot-guidebook.webp','Otsuka Leadership Lab mentor guidebook','PT Amerta Indah Otsuka · 2026','A 77-page digital guidebook for mentors in the leadership development program, from program foundations to the mentor\'s role.'],
+['web','img','ot-ilmu.webp','Otsuka Ilmu self-learning launch','PT Amerta Indah Otsuka · 2025–2026','Banners, access guides, and a how-to video that helped employees start using the new self-learning platform.'],
+['vid','video','ot-airoleplay','AI Roleplay teaser','PT Amerta Indah Otsuka · 2026','A short teaser introducing AI-based roleplay practice to employees.'],
+['mod','img','ot-flyer.webp','Training campaign flyers','PT Amerta Indah Otsuka · 2025–2026','Flyers and invitations for in-house training programs, such as Effective Negotiation Skill at Genba.'],
+['mod','img','ot-article.webp','Learning articles','PT Amerta Indah Otsuka · 2025','Visual articles on learning culture, flipped classrooms, and soft skills for factory staff.'],
+['el','img','kemenkes.webp','Arsiparis e-learning','Ministry of Health (Kemenkes) · 2024','An interactive module on archiving, guided by an illustrated character and ending with a quiz.'],
+['web','img','moodle-foto.webp','Online course: Fotografi Pendidikan','Thesis project, Educational Technology UNJ · 2024','A Moodle course built around learning objectives and a competency map, with microlearning topics.'],
+['web','img','rps.webp','Semester learning plan (RPS)','Educational Technology UNJ','Learning outcomes and course structure for the photography course, mapped before any content was built.'],
+['web','img','moodle-difusi.webp','Online course: Difusi Inovasi Pendidikan','UNJ LMS · 2023','Learning objects and course pages for a university course on educational innovation.'],
+['vid','video','kilaukata','KilauKata teaser','Motion graphic','A short animated teaser with original characters and scenes.'],
+['vid','img','saham.webp','SahamDariNol videos','Motion graphic','Long and short-form explainer videos on investing. The short videos reached 41.9K and 12.3K views.'],
+['vid','img','teknologi.jpg','Eco-friendly technology explainer','Motion graphic','An educational animation on clean energy and electric vehicles.'],
+['mod','img','mrt.webp','Onboarding book','PT MRT Jakarta · 2023','A pocket guide for new employees covering the company, its values, and orientation.'],
+['mod','img','bpk.webp','UN Board of Auditors flyer','BPK RI','Flyers supporting BPK\'s appointment to the UN Board of Auditors for 2026–2036.']
+].map(([k,ty,f,t,m,d])=>`<article class="fc pj" data-k="${k}"><div class="shot">${ty==='video'?`<video src="img/${f}.mp4" poster="img/${f}.jpg" controls playsinline preload="none" width="720" height="405" aria-label="${t}"></video>`:`<img src="img/${f}" alt="${t}" loading="lazy">`}</div><div class="meta">${m}</div><h3>${t}</h3><p>${d}</p></article>`).join('');
+
+$('more').innerHTML=[
+['mod','Forestry extension training modules','Ministry of Forestry (Kemenhut), 2025'],
+['web','ICT online course site','ICE Institute, 2024'],
+['vid','Motion graphic video','BPOM, 2023'],
+['vid','AR assets for disaster mitigation research','2022']
+].map(([k,t,d])=>`<div class="pj" data-k="${k}"><h3>${t}</h3><p>${d}</p></div>`).join('');
+
+const cats=[['all','All'],['el','E-learning'],['web','LMS and course design'],['vid','Video and motion'],['mod','Print and articles']];
+$('chips').innerHTML=cats.map(([k,l],i)=>`<button type="button" data-k="${k}" aria-pressed="${!i}">${l}</button>`).join('');
+$('chips').addEventListener('click',e=>{
+const b=e.target.closest('button');if(!b)return;
+const k=b.dataset.k;
+for(const c of $('chips').children)c.setAttribute('aria-pressed',c===b);
+for(const it of document.querySelectorAll('.pj'))it.hidden=k!=='all'&&it.dataset.k!==k;
+$('feat').hidden=!$('feat').querySelector(':scope>:not([hidden])');
+});
+
+$('loadDemo').addEventListener('click',()=>{$('stage').innerHTML='<iframe src="demo/tbc/story.html" title="TBC Education e-learning module" allow="autoplay; fullscreen"></iframe>';$('stage').querySelector('iframe').focus()});
+
+const burger=$('burger'),menu=$('menu');
+const setMenu=o=>{menu.classList.toggle('open',o);burger.setAttribute('aria-expanded',o);burger.setAttribute('aria-label',o?'Close menu':'Open menu')};
+burger.addEventListener('click',()=>setMenu(!menu.classList.contains('open')));
+menu.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.classList.contains('open')){setMenu(false);burger.focus()}});
+
+const links=[...menu.querySelectorAll('a')];
+const spy=new IntersectionObserver(es=>{for(const en of es)if(en.isIntersecting)for(const a of links)a.toggleAttribute('aria-current',a.hash==='#'+en.target.id)},{rootMargin:'-45% 0px -50% 0px'});
+for(const a of links){const s=document.querySelector(a.hash);if(s)spy.observe(s)}
+
+
+$('tools-list').innerHTML=[
+['E-learning and LMS',['Articulate Storyline','Adobe Captivate','Adobe Animate','Moodle']],
+['Design and video',['Photoshop','Illustrator','Premiere Pro','After Effects','Figma','Canva']],
+['Data and workflow',['Excel','Looker Studio','Apps Script','PowerPoint','Word']]
+].map(([h,l])=>`<div><h3>${h}</h3><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+
+const sk=['Instructional design','E-learning','Training needs analysis','LMS','Motion graphics','Curriculum design','Learning data'];
+$('bandList').innerHTML=[...sk,...sk,...sk].map(s=>`<li>${s}</li>`).join('');
+$('jobs').insertAdjacentHTML('afterbegin','<div class="fill"></div>');
+
+document.documentElement.classList.add('js');
+const rv=new IntersectionObserver(es=>{for(const en of es)if(en.isIntersecting){en.target.classList.add('on');rv.unobserve(en.target)}},{threshold:.12});
+for(const el of document.querySelectorAll('section h2,.svc>div,.job,.case,.fc,.more>div,.tools>div')){el.classList.add('rv');rv.observe(el)}
+}
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+{
+const root=document.documentElement;
+if(window.gsap&&window.ScrollTrigger){
+gsap.registerPlugin(ScrollTrigger);
+gsap.matchMedia().add('(prefers-reduced-motion: no-preference)',()=>{
+root.classList.remove('pre');
+const tl=gsap.timeline({defaults:{ease:'power3.out',duration:.7}});
+tl.from('.hero h1',{autoAlpha:0,y:30})
+.from('.hero p,.hero .acts',{autoAlpha:0,y:20,stagger:.12},'-=.4')
+.from('.blob',{autoAlpha:0,scale:.85,transformOrigin:'50% 100%'},'-=.5')
+.from('.photo',{autoAlpha:0,y:60,duration:.9},'-=.45')
+.from('.tagr',{autoAlpha:0,scale:.6,ease:'back.out(2)',stagger:.15},'-=.3');
+
+for(const b of document.querySelectorAll('.stats b')){
+const m=b.textContent.match(/^(\d+)(.*)$/);if(!m||+m[1]<2)continue;
+const o={v:0},end=+m[1];
+gsap.to(o,{v:end,duration:1.4,ease:'power2.out',scrollTrigger:{trigger:b,start:'top 85%',once:true},onUpdate:()=>{b.textContent=Math.round(o.v)+m[2]}});
+}
+
+gsap.to('.fill',{scaleY:1,ease:'none',scrollTrigger:{trigger:'#jobs',start:'top 70%',end:'bottom 60%',scrub:true}});
+gsap.fromTo('#bandList',{xPercent:0},{xPercent:-20,ease:'none',scrollTrigger:{trigger:'.band',start:'top bottom',end:'bottom top',scrub:true}});
+});
+}
+root.classList.remove('pre');
+}
+</script>
+</body>
+</html>
