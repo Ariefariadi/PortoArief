@@ -181,10 +181,6 @@ nav{display:flex;align-items:center;gap:28px;height:68px}
 [hidden]{display:none!important}
 .js .rv{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}.js .rv.on{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}*{transition:none!important}}
-.more{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:0 48px}
-.more div{padding:18px 0;border-top:1px solid var(--line)}
-.more h3{font-size:17px;margin-bottom:2px}
-.more p{margin:0;color:var(--soft);font-size:15px}
 </style>
 <section id="projects"><div class="wrap">
 <h2>Selected <em>projects</em></h2>
@@ -224,7 +220,6 @@ nav{display:flex;align-items:center;gap:28px;height:68px}
 <div class="mods" id="mods"></div>
 </article>
 <div class="feat" id="feat"></div>
-<div class="more" id="more"></div>
 </div></section>
 
 <style>
@@ -339,12 +334,6 @@ $('feat').innerHTML=[
 ['mod','img','bpk.webp','UN Board of Auditors flyer','BPK RI','Flyers supporting BPK\'s appointment to the UN Board of Auditors for 2026–2036.']
 ].map(([k,ty,f,t,m,d])=>`<article class="fc pj" data-k="${k}"><div class="shot">${ty==='video'?`<video src="img/${f}.mp4" poster="img/${f}.jpg" controls playsinline preload="none" width="720" height="405" aria-label="${t}"></video>`:`<img src="img/${f}" alt="${t}" loading="lazy">`}</div><div class="meta">${m}</div><h3>${t}</h3><p>${d}</p></article>`).join('');
 
-$('more').innerHTML=[
-['mod','Forestry extension training modules','Ministry of Forestry (Kemenhut), 2025'],
-['web','ICT online course site','ICE Institute, 2024'],
-['vid','Motion graphic video','BPOM, 2023'],
-['vid','AR assets for disaster mitigation research','2022']
-].map(([k,t,d])=>`<div class="pj" data-k="${k}"><h3>${t}</h3><p>${d}</p></div>`).join('');
 
 const cats=[['all','All'],['el','E-learning'],['web','LMS and course design'],['vid','Video and motion'],['mod','Print and articles']];
 $('chips').innerHTML=cats.map(([k,l],i)=>`<button type="button" data-k="${k}" aria-pressed="${!i}">${l}</button>`).join('');
@@ -381,7 +370,7 @@ $('jobs').insertAdjacentHTML('afterbegin','<div class="fill"></div>');
 
 document.documentElement.classList.add('js');
 const rv=new IntersectionObserver(es=>{for(const en of es)if(en.isIntersecting){en.target.classList.add('on');rv.unobserve(en.target)}},{threshold:.12});
-for(const el of document.querySelectorAll('section h2,.svc>div,.job,.case,.fc,.more>div,.tools>div')){el.classList.add('rv');rv.observe(el)}
+for(const el of document.querySelectorAll('section h2,.svc>div,.job,.case,.fc,.tools>div')){el.classList.add('rv');rv.observe(el)}
 }
 </script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
