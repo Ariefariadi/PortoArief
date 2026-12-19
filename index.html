@@ -50,7 +50,7 @@ nav{display:flex;align-items:center;gap:28px;height:68px}
 </header>
 
 <style>
-.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:56px;align-items:center;padding:56px 0 0}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:56px;align-items:center;padding-top:56px}
 .hero>div:first-child{padding-bottom:64px}
 .hero h1{font-size:clamp(38px,5.4vw,60px)}
 .hero h1 em,h2 em{font-style:italic;font-weight:300;color:var(--coral)}
@@ -64,7 +64,7 @@ nav{display:flex;align-items:center;gap:28px;height:68px}
 .tagr{position:absolute;padding:8px 16px;border-radius:99px;font-weight:700;font-size:14px;white-space:nowrap}
 .t1{right:-6%;top:58%;background:var(--coral);color:var(--navy);border:3px solid #fff}
 .t2{left:0;bottom:8%;background:var(--navy);color:#fff;border:3px solid #fff}
-@media(max-width:780px){.hero{grid-template-columns:1fr;padding:40px 0 0;gap:8px}.hero>div:first-child{padding-bottom:24px}.art{justify-self:start;max-width:300px;margin-left:8px}.t1{right:0}}
+@media(max-width:780px){.hero{grid-template-columns:1fr;padding-top:32px;gap:8px}.hero>div:first-child{padding-bottom:24px}.art{justify-self:center;max-width:300px}.t1{right:0}}
 </style>
 <main id="home">
 <div class="wrap hero">
@@ -207,7 +207,7 @@ nav{display:flex;align-items:center;gap:28px;height:68px}
 <div>
 <div class="meta">Try it yourself</div>
 <h3>TBC Education, a live e-learning module</h3>
-<p>The full Storyline module runs right here: menu, instructions, education videos, and quizzes. Built at Otsuka to help people understand and prevent tuberculosis. In Indonesian.</p>
+<p>The full Storyline module, playable in your browser: menu, instructions, education videos, and quizzes. Built at Otsuka to help people understand and prevent tuberculosis. In Indonesian.</p>
 <a href="demo/tbc/story.html" target="_blank" rel="noopener">Open in a new tab ↗</a>
 </div>
 <div class="stage" id="stage"><button type="button" id="loadDemo">Start the module</button></div>
@@ -274,6 +274,34 @@ footer{border-top:1px solid var(--line);padding:24px 0;color:var(--soft);font-si
 </main>
 <footer><div class="wrap">© 2026 Arief Ariadi Gunawan</div></footer>
 
+<style>
+@media(max-width:600px){
+body{font-size:16px}
+section{padding:64px 0}
+h2{margin-bottom:24px}
+.wrap{padding:0 20px}
+.hero h1{font-size:clamp(32px,9vw,40px)}
+.hero p{font-size:16px;margin:16px 0 24px}
+.acts .btn{flex:1;justify-content:center}
+.stats{grid-template-columns:1fr;gap:16px}
+.stats>div{display:flex;align-items:baseline;gap:16px}
+.stats b{font-size:36px;min-width:84px}
+.chips{flex-wrap:nowrap;overflow-x:auto;margin:-8px -20px 24px;padding:0 20px 4px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chips button{flex:none}
+.case{padding:16px;gap:20px;margin-bottom:32px}
+.facts{gap:24px;margin:12px 0}
+.mods{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.mods figcaption{font-size:12px}
+.feat{gap:32px;margin-bottom:32px}
+.fc h3{font-size:20px}
+.job{padding:22px 0}
+#jobs{padding-left:20px}
+.contact h2{font-size:32px}
+.cl a{font-size:16px}
+.try{padding:20px;margin-bottom:32px}
+}
+</style>
 <script>
 {
 const $=id=>document.getElementById(id);
